@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <title>Ukraine Land — Minecraft сервер для игроков из Украины</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  
+  <meta name="description" content="Ukraine Land — лучший Minecraft сервер с дружелюбным сообществом, интересными режимами и постоянными обновлениями." />
+  <meta name="keywords" content="Minecraft, сервер, Ukraine Land, Украина, игры, PvP, выживание, Minecraft сервер Украина" />
+  <meta name="author" content="Ukraine Land Team" />
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #0b1220;
+      color: white;
+    }
+
+    header {
+      background: linear-gradient(90deg, #1e40af, #facc15);
+      text-align: center;
+      padding: 20px;
+    }
+
+    nav {
+      background: #020617;
+      text-align: center;
+      padding: 10px;
+    }
+
+    nav a {
+      color: white;
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    .hero {
+      text-align: center;
+      padding: 120px 20px;
+      background: url('https://images.unsplash.com/photo-1611605698335-8b1569810432') center/cover;
+    }
+
+    .ip-box {
+      margin: 20px auto;
+      background: rgba(0,0,0,0.6);
+      padding: 15px 25px;
+      display: inline-block;
+      border-radius: 10px;
+    }
+
+    button {
+      padding: 10px 20px;
+      background: #2563eb;
+      border: none;
+      color: white;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+
+    .section {
+      padding: 60px 20px;
+      max-width: 1000px;
+      margin: auto;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Ukraine Land</h1>
+  <p>Minecraft сервер</p>
+</header>
+
+<nav>
+  <a href="#about">О сервере</a>
+  <a href="#features">Особенности</a>
+  <a href="#join">Как зайти</a>
+</nav>
+
+<section class="hero">
+  <h1>Играй на Ukraine Land</h1>
+  <p>Лучший Minecraft сервер для игроков из Украины</p>
+
+  <div class="ip-box">
+    IP: <b id="ip">timoxa99991.aternos.me</b>
+  </div>
+  <br />
+  <button onclick="copyIP()">Скопировать IP</button>
+</section>
+
+<section id="about" class="section">
+  <h2>О сервере</h2>
+  <p>Ukraine Land — это Minecraft сервер с дружелюбным сообществом и обновлениями.</p>
+</section>
+
+<section id="features" class="section">
+  <h2>Особенности</h2>
+  <p>🌍 Выживание | ⚔️ PvP | 🎁 Ивенты</p>
+</section>
+
+<section id="join" class="section">
+  <h2>Как зайти</h2>
+  <ol>
+    <li>Открой Minecraft</li>
+    <li>Сетевая игра</li>
+    <li>Добавь сервер</li>
+    <li>IP: timoxa99991.aternos.me</li>
+  </ol>
+</section>
+
+<script>
+function copyIP() {
+  const ip = document.getElementById("ip").innerText;
+  navigator.clipboard.writeText(ip);
+  alert("IP скопирован: " + ip);
+}
+</script>
+
+</body>
+</html>
